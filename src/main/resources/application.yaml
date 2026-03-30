@@ -1,0 +1,33 @@
+spring:
+  profiles:
+    active: dev  # 激活开发环境配置
+  application:
+    name: JSPEndProject
+
+  jackson:
+    default-property-inclusion: non_null
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.example.jspendproject.entity
+  # 枚举包扫描路径：让 MyBatis-Plus 自动处理 @EnumValue 注解的枚举与数据库整数值的互转
+  type-enums-package: com.example.jspendproject.common.enums
+  configuration:
+    map-underscore-to-camel-case: true
+    # 枚举处理器：配合 @EnumValue 注解实现枚举自动映射
+    default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+    enabled: true
+  api-docs:
+    path: /v3/api-docs
+    enabled: true
+
+# JWT 配置
+jwt:
+  secret: "JSPEndProject-SecretKey-MustBe256BitsLong-ChangeInProduction-2024"
+  expiration: 86400000   # Token 有效期：24小时（毫秒）

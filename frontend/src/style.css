@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Sarasa+Mono+SC:wght@400;600&display=swap');
+
+:root {
+  --bg: #101522;
+  --bg2: #0b0f1a;
+  --card: #151d30;
+  --line: #2f3b57;
+  --text: #e7ebff;
+  --muted: #9ea9c8;
+  --accent: #48e5c2;
+  --accent-2: #6ea8fe;
+  --error: #ff6b81;
+  --success: #3ddc97;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  font-family: 'Noto Serif SC', serif;
+  background:
+    radial-gradient(circle at 15% -10%, rgba(72, 229, 194, 0.22), transparent 42%),
+    radial-gradient(circle at 90% 110%, rgba(110, 168, 254, 0.24), transparent 44%),
+    linear-gradient(160deg, var(--bg) 0%, var(--bg2) 100%);
+}
+
+code {
+  font-family: 'Sarasa Mono SC', monospace;
+  font-size: 12px;
+  color: #b8ffe3;
+}
+
+.auth-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.auth-card {
+  width: min(560px, 100%);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent), var(--card);
+  backdrop-filter: blur(2px);
+  padding: 28px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35);
+}
+
+.badge {
+  margin: 0;
+  width: fit-content;
+  color: #102018;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-family: 'Sarasa Mono SC', monospace;
+}
+
+h1 {
+  margin: 14px 0 8px;
+  font-size: 34px;
+}
+
+.subtitle {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+.tabs {
+  margin-top: 24px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.tab-btn {
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: #1a2440;
+  color: var(--text);
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.tab-btn.active {
+  border-color: var(--accent);
+  color: #0f1e18;
+  background: var(--accent);
+  font-weight: 700;
+}
+
+.form {
+  margin-top: 18px;
+  display: grid;
+  gap: 12px;
+}
+
+label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+input {
+  height: 40px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  outline: none;
+  padding: 0 12px;
+  color: var(--text);
+  background: #0e1528;
+  font-family: 'Sarasa Mono SC', monospace;
+}
+
+input:focus {
+  border-color: var(--accent-2);
+}
+
+.submit,
+.logout {
+  margin-top: 8px;
+  height: 42px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-family: 'Noto Serif SC', serif;
+}
+
+.submit {
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: #0f1f20;
+}
+
+.submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.notice {
+  margin-top: 14px;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.notice.error {
+  background: rgba(255, 107, 129, 0.16);
+  color: #ffd5dd;
+  border: 1px solid rgba(255, 107, 129, 0.42);
+}
+
+.notice.success {
+  background: rgba(61, 220, 151, 0.15);
+  color: #ceffe8;
+  border: 1px solid rgba(61, 220, 151, 0.4);
+}
+
+.token-box {
+  margin-top: 18px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  padding: 12px;
+  background: rgba(11, 15, 26, 0.35);
+}
+
+.token-title {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.token-value {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  word-break: break-all;
+  font-family: 'Sarasa Mono SC', monospace;
+  color: #b8ffe3;
+}
+
+.logout {
+  margin-top: 10px;
+  width: 100%;
+  background: rgba(255, 107, 129, 0.18);
+  color: #ffd5dd;
+  border: 1px solid rgba(255, 107, 129, 0.44);
+}
