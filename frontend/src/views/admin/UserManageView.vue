@@ -1,5 +1,7 @@
-<!-- 管理员-用户管理页面 -->
-<!-- 功能：用户列表、禁用/启用账号、重置密码 -->
 <template>
-  <div>TODO: 用户管理</div>
+  <section class="placeholder-page">
+    <p class="badge">Admin</p>
+    <h1>用户管理</h1>
+    <p class="subtitle">当前页面已纳入正式布局，后续继续实现用户列表、状态修改和账号管理。</p>
+  </section>
 </template>

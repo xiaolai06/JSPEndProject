@@ -1,5 +1,7 @@
-<!-- 教师-我的班级页面 -->
-<!-- 功能：创建班级、查看班级列表、查看班级学生、生成邀请码 -->
 <template>
-  <div>TODO: 我的班级</div>
+  <section class="placeholder-page">
+    <p class="badge">Teacher</p>
+    <h1>我的班级</h1>
+    <p class="subtitle">当前页面已纳入正式布局，后续继续实现创建班级、邀请学生、班级列表和学生查看。</p>
+  </section>
 </template>
